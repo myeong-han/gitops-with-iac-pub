@@ -1,0 +1,4 @@
+curl -sfL https://get.k3s.io | sh -s - server \
+--docker \
+--datastore-endpoint="postgres://neondb_owner:npg_aSPnRjLh4d8m@ep-tiny-paper-a1crhp1d-pooler.ap-southeast-1.aws.neon.tech:5432/k3s" \
+--disable traefik --disable-network-policy
